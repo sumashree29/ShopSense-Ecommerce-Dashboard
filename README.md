@@ -26,18 +26,6 @@ Dataset Source: **Kaggle – Multi-Category E-commerce Behavior Data**
 - 🔥 Engagement Heatmap (Day vs Hour)  
 - 👥 Customer Segmentation using Scatter Plot  
 - 🎛️ Fully Interactive Filters (Category, Brand, Time)
-
----
-## 🧰 Tech Stack
-
-| Layer         | Technology                |
-| ------------- | ------------------------- |
-| Visualization | Tableau Public            |
-| Data Cleaning | Excel, Tableau Prep       |
-| Dataset       | Kaggle E-commerce Dataset |
-| OS            | Windows 10 / 11           |
-| Documentation | MS Word / PowerPoint      |
-
 ---
 
 ## ⚙️ Installation Guide
@@ -80,21 +68,7 @@ Use Windows Virtual Machine (Tableau not natively supported)
 
 ---
 
-## 💻 Usage Examples
 
-### KPI Revenue Calculation (Tableau Calculated Field)
-
-```text
-SUM([price]) WHERE [event_type] = "purchase"
-```
-
-### Conversion Rate
-
-```text
-COUNT(Purchase) / COUNT(Views) * 100
-```
-
----
 
 ## 🗂️ Project Structure
 
@@ -134,31 +108,6 @@ ShopSense-Ecommerce-Dashboard/
   * brand
   * price
 
----
-
-
-
-## 🖼️ Screenshots
-
-* KPI Dashboard:
-
-  <img width="1274" height="879" alt="Screenshot 2025-11-05 215040" src="https://github.com/user-attachments/assets/a8c89955-6662-45e6-9845-d7b2df468556" />
-
-* Sales Trend:
-
-  <img width="1277" height="886" alt="Screenshot 2025-11-05 215116" src="https://github.com/user-attachments/assets/d234cb89-5098-46dc-be9b-3a063c8eabe8" />
-
-* Top Products:
-
-  <img width="1589" height="945" alt="Screenshot 2025-11-05 215359" src="https://github.com/user-attachments/assets/5d7ef2f0-ca9b-401d-8f8f-b01f6056b0d2" />
-
-* Conversion Funnel:
-
-  <img width="1593" height="920" alt="Screenshot 2025-11-05 215430" src="https://github.com/user-attachments/assets/a2c71174-005a-43eb-bb7e-f3f9dfb090ab" />
-
-* Engagement Heatmap:
-
-   <img width="1598" height="917" alt="Screenshot 2025-11-05 215501" src="https://github.com/user-attachments/assets/6a2b92c5-e01c-4835-bfd0-e60c84bb07a9" />
 
 
 
